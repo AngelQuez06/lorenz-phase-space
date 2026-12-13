@@ -1,0 +1,12 @@
+# Compiled C++ binaries & object files
+*.exe
+
+# Generated simulation data
+*.csv
+
+# VS Code workspace settings
+.vscode/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
