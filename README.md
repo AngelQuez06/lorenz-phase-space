@@ -1,4 +1,4 @@
-# lorenz-phase-space
+# Lorenz Phase Space
 
 A C++ and Python simulation that tracks how **10,000 closely grouped particles** diverge into chaos inside the 3D Lorenz system. The numerical solver runs in parallel using **OpenMP**, and a **Python** script handles summary statistics and 3D plotting.
 
@@ -34,7 +34,7 @@ Using standard chaotic parameters ($\sigma = 10.0$, $\rho = 28.0$, $\beta = 8/3$
 
 ---
 
-## Project Layout
+## Repository Structure
 
 ```text
 lorenz-phase-space/
@@ -48,3 +48,41 @@ lorenz-phase-space/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
+
+---
+
+## Build & Run
+
+Run all commands from the repository root (`lorenz-phase-space/`).
+
+1. **Compile and run the C++ simulation:**
+
+   ```bash
+   g++ -O3 -fopenmp src/main.cpp -o main
+   ```
+
+   ```bash
+   # Linux / macOS
+   ./main
+
+   # Windows
+   main.exe
+   ```
+
+   This generates `trajectories.csv` in the repository root.
+
+2. **Install Python dependencies and run the visualization:**
+
+   ```bash
+   pip install -r requirements.txt
+   python scripts/plot.py
+   ```
+
+   When prompted, enter `single` to plot the trajectory of `id_particle = 0`, or press `Enter` to render the full 10,000-particle cloud at `step = 2500`.
+
+---
+
+## Usage & Rights
+
+**All Rights Reserved.** This repository is published for portfolio and reference purposes only. You may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission.

@@ -1,8 +1,15 @@
 # Compiled C++ binaries & object files
 *.exe
+main
+a.out
 
 # Generated simulation data
 *.csv
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
 
 # VS Code workspace settings
 .vscode/
